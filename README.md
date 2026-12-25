@@ -6,6 +6,8 @@ Search any topic and instantly see what the community is discussing - newest fir
 
 ---
 
+[**Open the community news dashboard**](https://sahirvhora.github.io/latest-news/)
+
 ## Features
 
 | Feature | Detail |
